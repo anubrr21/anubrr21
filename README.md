@@ -3,7 +3,7 @@
 <p align="center">
   <a href="mailto:anubratabhattacharyya81@gmail.com"><img src="https://img.shields.io/badge/Email-00d4ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/anubrata-bhattacharyya-457291263/"><img src="https://img.shields.io/badge/LinkedIn-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://portfolio-anubrr21s-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff2d95?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://portfolio-nine-gamma-rsvui25yxo.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff2d95?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <img src="https://komarev.com/ghpvc/?username=anubrr21&label=PROFILE+VIEWS&color=0d1220&style=for-the-badge" alt="Profile views">
 </p>
 
