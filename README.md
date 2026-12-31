@@ -7,7 +7,7 @@
   <img src="https://komarev.com/ghpvc/?username=anubrr21&label=PROFILE+VIEWS&color=0d1220&style=for-the-badge" alt="Profile views">
 </p>
 
-<img src="assets/terminal.svg" width="100%" alt="Terminal: computer science undergraduate at VIT-AP University, working on vision and speech interfaces, full-stack web and Android.">
+<img src="assets/terminal.svg" width="100%" alt="Terminal: computer science undergraduate at VIT University, working on vision and speech interfaces, full-stack web and Android.">
 
 <img src="assets/pipeline.svg" width="100%" alt="How Hands Free Computer works: webcam to hand landmarks to per-finger classifiers to cursor actions, and microphone to speech-to-text to command parser to apps, music and system.">
 

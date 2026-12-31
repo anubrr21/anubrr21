@@ -266,7 +266,7 @@ def terminal(data):
     current, longest, best, active = streaks(data.get("days", []))
     script = [
         ("$ whoami", TEXT),
-        ("anubrata  /  computer science undergraduate, VIT-AP University", MUTED),
+        ("anubrata  /  computer science undergraduate, VIT University", MUTED),
         ("$ cat focus.txt", TEXT),
         ("vision + speech interfaces, full-stack web, Android", CYAN),
         ("$ git log --since=1.year --oneline | wc -l", TEXT),
