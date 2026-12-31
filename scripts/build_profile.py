@@ -239,7 +239,7 @@ def hero():
 {stars}
 </g>
 <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="21" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".75"/>
-<text class="kicker" x="74" y="92">B.TECH CSE / VIT-AP UNIVERSITY</text>
+<text class="kicker" x="74" y="92">B.TECH CSE / VIT UNIVERSITY</text>
 <text class="name" x="70" y="168">Anubrata Bhattacharyya</text>
 <rect class="underline" x="74" y="190" width="430" height="5" rx="2.5" fill="url(#neon)"/>
 {typed}
