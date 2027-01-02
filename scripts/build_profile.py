@@ -16,6 +16,7 @@ MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',m
 BG, PANEL, EDGE = "#070a12", "#0d1220", "#1d2740"
 TEXT, MUTED = "#eef2ff", "#8d99b8"
 CYAN, VIOLET, PINK, GREEN = "#00d4ff", "#8b5cf6", "#ff2d95", "#3dffa2"
+AMBER, CORAL = "#ffb81c", "#ff5a36"
 LEVELS = ["#1b2540", "#0e7fa6", "#00d4ff", "#8b5cf6", "#ff2d95"]
 LANG_COLOURS = {
     "Python": "#4b8bbe", "JavaScript": "#f7df1e", "TypeScript": "#3178c6", "HTML": "#ff6a3d",
@@ -25,6 +26,10 @@ LANG_COLOURS = {
 TAGLINES = ["I build software you can wave at and talk to", "Computer vision, speech and full-stack",
             "Turning real-world signals into working products"]
 PROJECTS = [
+    dict(slug="vidyaroute", icon="sunroad", title="विद्याRoute", accent=(AMBER, CORAL),
+         lines=["Career guidance for students in India: college", "chances, careers and costs from official data",
+                "and tested models, in 13 languages."],
+         tags=["JavaScript", "Node.js", "SQLite", "Three.js"]),
     dict(slug="handsfree", icon="hand", title="Hands Free Computer", accent=(CYAN, VIOLET),
          lines=["Control a laptop with one hand in the air and", "your voice. Gesture mouse, per-finger",
                 "classifiers and a voice assistant."],
@@ -51,6 +56,7 @@ PROJECTS = [
          tags=["Java", "DSA"]),
 ]
 ICONS = {
+    "sunroad": '<path d="M9 25a13 13 0 0 1 26 0M3 25h38M18 25l-7 15M26 25l7 15M22 29v3M22 36v4M22 4v3M7 10l2 2M37 10l-2 2"/>',
     "hand": '<path d="M9 30V14a3 3 0 0 1 6 0v10M15 22V9a3 3 0 0 1 6 0v13M21 22V11a3 3 0 0 1 6 0v13M27 24v-8a3 3 0 0 1 6 0v14c0 8-5 13-12 13-6 0-9-3-12-8l-5-9a3 3 0 0 1 5-3l3 4"/>',
     "cloud": '<path d="M12 30a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1-1 13z"/><path d="M15 36l-2 5M22 36l-2 5M29 36l-2 5"/>',
     "radio": '<circle cx="22" cy="24" r="4"/><path d="M13 15a13 13 0 0 0 0 18M31 15a13 13 0 0 1 0 18M7 9a21 21 0 0 0 0 30M37 9a21 21 0 0 1 0 30"/>',

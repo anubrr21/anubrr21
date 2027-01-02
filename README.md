@@ -16,6 +16,9 @@
 <h2 align="center">Things I've built</h2>
 
 <p align="center">
+  <a href="https://github.com/anubrr21/vidyaroute"><img src="assets/card-vidyaroute.svg" width="49%" alt="VidyaRoute: free career guidance for students in India, with official data, tested models and 13 languages."></a>
+</p>
+<p align="center">
   <a href="https://github.com/anubrr21/handsfreecomputerassistant"><img src="assets/card-handsfree.svg" width="49%" alt="Hands Free Computer: control a laptop with one hand in the air and your voice."></a>
   <a href="https://github.com/anubrr21/weatherGPT"><img src="assets/card-weathergpt.svg" width="49%" alt="WeatherGPT: weather assistant for India in 13 Indian languages."></a>
 </p>
